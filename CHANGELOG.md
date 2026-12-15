@@ -2,6 +2,10 @@
 
 All notable changes to the "Gravity" theme will be documented in this file.
 
+## [1.8.1] - 2026-12-14
+### Update
+- Changes color of tab border for modern ui.
+
 ## [1.8.0] - 2026-07-23
 ### Update
 - Removes macOS style scrollbars with rounded corners.

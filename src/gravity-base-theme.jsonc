@@ -60,7 +60,7 @@
 		"editorGroupHeader.tabsBackground": "#1e1e1e",
 		"tab.activeBackground": "#2b2b2b",
 		"tab.activeBorder": "@color_base",
-		"tab.border": "#0d0d0d",
+		"tab.border": "#1e1e1e",
 		"tab.inactiveBackground": "#1e1e1e",
 		"tab.selectedBorderTop": "#2b2b2b",
 		// titleBar
